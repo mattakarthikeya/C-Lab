@@ -6,7 +6,7 @@ This is my beginner-level project created while starting my journey in Python pr
 
 ## 🚀 Project Overview
 
-The Hello World program is one of the first programs every programmer learns. It helps beginners understand the basic syntax and execution of Python.
+The Hello World program is one of the first programs every  programmer learns. It helps beginners understand the basic syntax and execution of Python.
 
 ## 💻 Code
 
